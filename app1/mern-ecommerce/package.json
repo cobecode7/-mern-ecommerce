@@ -1,0 +1,29 @@
+{
+  "name": "mern-ecommerce",
+  "version": "1.0.0",
+  "description": "Professional MERN Stack Ecommerce Platform",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm run dev",
+    "build": "cd backend && npm run build && cd ../frontend && npm run build",
+    "start": "cd backend && npm start",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "seed": "cd backend && npm run seed"
+  },
+  "keywords": [
+    "ecommerce",
+    "mern",
+    "typescript",
+    "react",
+    "nodejs",
+    "mongodb",
+    "express"
+  ],
+  "author": "MERN Ecommerce Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
